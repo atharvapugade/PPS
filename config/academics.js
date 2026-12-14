@@ -34,8 +34,8 @@ export const academicsConfig = {
       ],
       approach:
         "Concept-driven instruction, regular formative feedback, and encouragement to participate in state and district-level academic competitions.",
-      image: "/images/achievements/games-of-gems-2024.jpg",
-      imageAlt: "Prakash Public School students at the State Level Sci-Maths Quiz",
+      image: "/images/campus/school-band-assembly.jpg",
+      imageAlt: "Students and school band assembled in front of Prakash Public School",
     },
     {
       id: "secondary",
@@ -51,8 +51,8 @@ export const academicsConfig = {
       ],
       approach:
         "Mentored academic preparation, structured assessments, and real-world problem-solving opportunities.",
-      image: "/images/achievements/youth-ideathon-2024.jpg",
-      imageAlt: "Senior students of Prakash Public School recognized at Youth Ideathon 2024",
+      image: "/images/events/independence-day-flag-hoisting.jpg",
+      imageAlt: "Senior students leading flag hoisting at Prakash Public School",
     },
   ],
   methodology: [

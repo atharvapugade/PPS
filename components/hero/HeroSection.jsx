@@ -88,29 +88,7 @@ export default function HeroSection() {
       {/* Editorial Left-Aligned Content */}
       <div className="relative z-10 mx-auto w-full max-w-[1440px] px-5 sm:px-8">
         <div className="max-w-3xl">
-          {/* 1. School Branding Label */}
-          <motion.div
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="mb-7 flex items-center gap-3.5"
-          >
-            <div className="relative h-9 w-9 shrink-0 overflow-hidden rounded-full border border-brand-amber-bright bg-white shadow-sm">
-              <Image
-                src={schoolConfig.logo.src}
-                alt={schoolConfig.logo.alt}
-                fill
-                sizes="36px"
-                className="object-cover"
-              />
-            </div>
-            <span className="h-px w-8 bg-brand-amber-bright" />
-            <span className="text-xs font-bold uppercase tracking-[0.26em] text-brand-amber-bright">
-              Prakash Public School | Ishwarpur
-            </span>
-          </motion.div>
-
-          {/* 2. Main Headline — Line-by-Line Reveal */}
+          {/* Main Headline — Line-by-Line Reveal */}
           <h1 className="font-display heading-hero font-extrabold text-white drop-shadow-sm">
             <span className="block overflow-hidden">
               <motion.span

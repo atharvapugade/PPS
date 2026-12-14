@@ -274,15 +274,15 @@ export default function HomePage() {
 
                 <ImageCurtain delay={0.24} className="group relative h-52 md:h-[242px]">
                   <Image
-                    src="/images/events/teachers-cultural-day.jpg"
-                    alt="Teachers and students cultural day"
+                    src="/images/events/independence-day-flag-hoisting.jpg"
+                    alt="78th Independence Day flag hoisting at Prakash Public School"
                     fill
                     sizes="(max-width: 768px) 50vw, 21vw"
                     className="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
                   <div className="absolute bottom-3 left-4 text-white">
-                    <h3 className="font-display text-sm font-bold">Community</h3>
+                    <h3 className="font-display text-sm font-bold">Flag Hoisting</h3>
                   </div>
                 </ImageCurtain>
               </div>

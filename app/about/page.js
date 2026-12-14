@@ -121,8 +121,8 @@ export default function AboutPage() {
           </Reveal>
           <ImageCurtain delay={0.12} className="relative h-80 lg:col-span-6 lg:h-[420px]">
             <Image
-              src="/images/events/teachers-cultural-day.jpg"
-              alt="Teachers and students celebrating together at Prakash Public School"
+              src="/images/campus/school-band-assembly.jpg"
+              alt="School band and students assembled in front of Prakash Public School"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"

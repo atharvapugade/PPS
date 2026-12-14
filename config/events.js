@@ -1,9 +1,18 @@
 export const eventsConfig = {
   events: [
     {
+      id: "independence-day-flag-hoisting",
+      title: "Independence Day Flag Hoisting",
+      category: "National Days",
+      description:
+        "Ceremonial flag hoisting and student parade in the school courtyard celebrating India's Independence Day.",
+      image: "/images/events/independence-day-flag-hoisting.jpg",
+      imageAlt: "78th Independence Day flag hoisting at Prakash Public School",
+    },
+    {
       id: "independence-day-celebration",
       title: "Patriotic & Cultural Stage Celebrations",
-      category: "National Days",
+      category: "Cultural",
       description:
         "Students honour national milestones through patriotic attire, cultural performances, and spirited stage presentations on campus.",
       image: "/images/events/independence-day-celebration.jpg",
@@ -37,15 +46,6 @@ export const eventsConfig = {
       imageAlt: "Students dressed in traditional Indian sarees on campus",
     },
     {
-      id: "teachers-cultural-day",
-      title: "Teachers & Students Cultural Gathering",
-      category: "Community",
-      description:
-        "Memorable campus moments celebrating the bond between educators and students during school cultural programmes.",
-      image: "/images/events/teachers-cultural-day.jpg",
-      imageAlt: "Teachers and students together in traditional attire on campus",
-    },
-    {
       id: "onam-pookalam",
       title: "Onam Pookalam Celebration",
       category: "Festivals",
@@ -66,59 +66,37 @@ export const eventsConfig = {
   ],
   achievements: [
     {
-      id: "youth-ideathon-2024",
-      title: "Youth Ideathon 2024 — Top 500 Global Teams",
-      category: "Innovation & STEM",
-      year: "2024",
-      badge: "National / Global Recognition",
-      description:
-        "Out of 32,000+ global idea submissions, two PPS teams—PPS Future Techies (Albert Thomas, Mrunmai Gupte, Aryan Kale) and PPS Optitech (Yashvardhan Thorat – Class 12, Shivraj Patil – Class 12, Tanishka Ambardekar – Class 11)—were selected in Round 1 (Top 1,500) and progressed to Round 2 (Top 500), winning a cash prize of ₹1,000.",
-      image: "/images/achievements/youth-ideathon-2024.jpg",
-      imageAlt: "Youth Ideathon 2024 achievement poster for PPS Future Techies and PPS Optitech",
-    },
-    {
-      id: "interschool-debate-2024",
-      title: "1st Place — Memorial Interschool Debate 2024–25",
-      category: "Oratory & Debate",
-      year: "2024–25",
-      badge: "1st Place • ₹5,001 Prize",
-      description:
-        "Neel Vinod Walvekar and Janhavi Anil Patil (Class X) secured 1st place and a cash prize of ₹5,001 at the Kamgaarnete Late Prakash Patil (Tatya) Memorial Interschool Debate Competition 2024–25.",
-      image: "/images/achievements/debate-competition-2024.jpg",
-      imageAlt: "1st Place Interschool Debate Competition achievement by Class X students",
-    },
-    {
-      id: "games-of-gems-2024",
-      title: "2nd Place — Games of the Gems '24 State Sci-Maths Quiz",
-      category: "Academics & Quiz",
-      year: "2024",
-      badge: "2nd of 38 Schools • ₹5,000 Prize",
-      description:
-        "Competing against 38 schools at the State Level Interschool Sci-Maths Quiz Competition 2024 (organized by Zeal International School & Jr. College, Sangli), our students secured 2nd place and a cash prize of ₹5,000.",
-      image: "/images/achievements/games-of-gems-2024.jpg",
-      imageAlt: "State Level Sci-Maths Quiz Competition 2024 2nd place winners",
-    },
-    {
-      id: "archery-district-2024",
-      title: "3rd Rank — District Level U14 Boys Archery",
+      id: "roller-skating-2026",
+      title: "1st Rank — District Level Roller Skating 2026",
       category: "Sports",
-      year: "2024",
-      badge: "Qualified for Divisional Level",
+      year: "2026",
+      badge: "1st Rank • Sangli District",
       description:
-        "Arhan S. Garud secured 3rd rank in the District Level U14 Boys Archery Tournament and qualified for the Divisional Level.",
-      image: "/images/achievements/archery-arhan-garud.jpg",
-      imageAlt: "Arhan S Garud with medal from District Level U14 Boys Archery Tournament",
+        "Arush Prasanna Shah secured 1st Rank in Sangli District at the District Level Roller Skating Competition 2026.",
+      image: "/images/achievements/roller-skating-arush-shah.jpg",
+      imageAlt: "Arush Prasanna Shah — 1st Rank in District Level Roller Skating Competition 2026",
     },
     {
-      id: "ideal-teacher-2024",
-      title: "Ideal Teacher 2024 — Krishna Sahodaya Complex",
-      category: "Faculty Excellence",
-      year: "2024",
-      badge: "Faculty Honour",
+      id: "achievements-honours-board",
+      title: "Youth Ideathon Top 500, Debate & State Quiz Honours",
+      category: "Academics & Innovation",
+      year: "2024–25",
+      badge: "National, State & District Honours",
       description:
-        "Educator C. Sivan Raj was honoured with the Ideal Teacher 2024 award by the Krishna Sahodaya Complex, Sangli.",
-      image: "/images/achievements/ideal-teacher-2024.jpg",
-      imageAlt: "C Sivan Raj receiving Ideal Teacher 2024 award",
+        "Highlights include Youth Ideathon 2024 Top 500 (out of 32,000+ global submissions), 1st Place in Memorial Interschool Debate (₹5,001), 2nd Place of 38 schools in Games of the Gems '24 State Sci-Maths Quiz (₹5,000), 3rd Rank in District U14 Boys Archery, and Ideal Teacher 2024 (C. Sivan Raj).",
+      image: "/images/achievements/achievements-showcase-hd.jpg",
+      imageAlt: "Prakash Public School Urun-Islampur Achievements Showcase Board",
+    },
+    {
+      id: "school-band-parade",
+      title: "School Band & Ceremonial Excellence",
+      category: "Co-Curricular",
+      year: "Campus",
+      badge: "Student Leadership",
+      description:
+        "Our student marching band and assembly squads exemplify discipline, teamwork, and school pride during campus ceremonies.",
+      image: "/images/campus/school-band-assembly.jpg",
+      imageAlt: "Prakash Public School band and students assembled on campus",
     },
   ],
   galleryItems: [
@@ -129,10 +107,10 @@ export const eventsConfig = {
       image: "/images/campus/school-building.jpg",
     },
     {
-      id: "g-achievements-board",
-      title: "Nurturing Excellence — Achievements Showcase",
-      category: "Academics",
-      image: "/images/achievements/achievements-showcase-hd.jpg",
+      id: "g-band-assembly",
+      title: "School Band & Campus Assembly",
+      category: "Campus",
+      image: "/images/campus/school-band-assembly.jpg",
     },
     {
       id: "g-aerial",
@@ -145,6 +123,12 @@ export const eventsConfig = {
       title: "Morning Courtyard Assembly",
       category: "Students",
       image: "/images/campus/morning-assembly.jpg",
+    },
+    {
+      id: "g-flag-hoisting",
+      title: "78th Independence Day Flag Hoisting",
+      category: "Celebrations",
+      image: "/images/events/independence-day-flag-hoisting.jpg",
     },
     {
       id: "g-yoga",
@@ -165,12 +149,6 @@ export const eventsConfig = {
       image: "/images/events/traditional-day-students.jpg",
     },
     {
-      id: "g-teachers",
-      title: "Teachers & Students Cultural Day",
-      category: "Cultural Events",
-      image: "/images/events/teachers-cultural-day.jpg",
-    },
-    {
       id: "g-onam",
       title: "Onam Pookalam Celebrations",
       category: "Celebrations",
@@ -183,34 +161,16 @@ export const eventsConfig = {
       image: "/images/events/founder-tribute.jpg",
     },
     {
-      id: "g-ideathon",
-      title: "Youth Ideathon 2024 — Top 500",
-      category: "Academics",
-      image: "/images/achievements/youth-ideathon-2024.jpg",
-    },
-    {
-      id: "g-debate",
-      title: "Interschool Debate 1st Place",
-      category: "Academics",
-      image: "/images/achievements/debate-competition-2024.jpg",
-    },
-    {
-      id: "g-quiz",
-      title: "Games of the Gems '24 Quiz",
-      category: "Academics",
-      image: "/images/achievements/games-of-gems-2024.jpg",
-    },
-    {
-      id: "g-archery",
-      title: "District U14 Archery — 3rd Rank",
+      id: "g-skating",
+      title: "District Roller Skating 1st Rank — Arush Shah",
       category: "Sports",
-      image: "/images/achievements/archery-arhan-garud.jpg",
+      image: "/images/achievements/roller-skating-arush-shah.jpg",
     },
     {
-      id: "g-teacher-award",
-      title: "Ideal Teacher 2024 Award",
+      id: "g-achievements-board",
+      title: "Nurturing Excellence — Achievements Showcase",
       category: "Academics",
-      image: "/images/achievements/ideal-teacher-2024.jpg",
+      image: "/images/achievements/achievements-showcase-hd.jpg",
     },
   ],
 };

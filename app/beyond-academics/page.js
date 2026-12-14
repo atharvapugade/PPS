@@ -21,18 +21,18 @@ const ACTIVITIES = [
     image: "/images/activities/yoga-session.jpg",
   },
   {
-    title: "Archery & Competitive Sports",
+    title: "District Sports & Roller Skating",
     category: "Athletics",
     description:
-      "Students represent the school in district-level tournaments, including U14 Archery.",
-    image: "/images/achievements/archery-arhan-garud.jpg",
+      "Students represent the school in district-level tournaments, earning top ranks in roller skating and archery.",
+    image: "/images/achievements/roller-skating-arush-shah.jpg",
   },
   {
-    title: "Interschool Debate & Oratory",
-    category: "Public Speaking",
+    title: "Ceremonial Parade & Flag Salutation",
+    category: "Leadership & Discipline",
     description:
-      "Developing articulate, confident speakers who excel in memorial interschool debates.",
-    image: "/images/achievements/debate-competition-2024.jpg",
+      "Student prefects and ceremonial squads lead flag hoisting and national day parades with pride.",
+    image: "/images/events/independence-day-flag-hoisting.jpg",
   },
   {
     title: "Patriotic & Stage Performances",
