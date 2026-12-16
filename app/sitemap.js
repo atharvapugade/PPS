@@ -11,6 +11,7 @@ export default function sitemap() {
     "/achievements",
     "/events",
     "/gallery",
+    "/mandatory-disclosure",
     "/contact",
     "/privacy-policy",
     "/terms-and-conditions",

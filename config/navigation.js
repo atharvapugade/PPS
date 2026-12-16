@@ -20,6 +20,11 @@ export const navigationConfig = {
           href: "/about#values",
           description: "Discipline, holistic growth, and parent-school collaboration.",
         },
+        {
+          label: "Mandatory Disclosure",
+          href: "/mandatory-disclosure",
+          description: "CBSE Appendix IX general info, documents, staff, and infrastructure.",
+        },
       ],
     },
     {
@@ -81,6 +86,7 @@ export const navigationConfig = {
     { label: "Facilities", href: "/facilities" },
     { label: "Beyond Academics", href: "/beyond-academics" },
     { label: "Achievements", href: "/achievements" },
+    { label: "Mandatory Disclosure", href: "/mandatory-disclosure" },
     { label: "Events", href: "/events" },
     { label: "Gallery", href: "/gallery" },
     { label: "Contact", href: "/contact" },

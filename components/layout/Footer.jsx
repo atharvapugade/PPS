@@ -88,6 +88,11 @@ export default function Footer() {
             </h3>
             <ul className="mt-5 space-y-2.5 text-sm text-white/75">
               <li>
+                <Link href="/mandatory-disclosure" className="font-semibold text-brand-amber-bright hover:text-white">
+                  CBSE Mandatory Disclosure
+                </Link>
+              </li>
+              <li>
                 <Link href="/admissions" className="hover:text-white">
                   Admissions Enquiry
                 </Link>
