@@ -1,4 +1,4 @@
-import { FileText, ExternalLink, Clock } from "lucide-react";
+import { FileText, ExternalLink, Clock, Info } from "lucide-react";
 import PageHeader from "@/components/ui/PageHeader";
 import { disclosureConfig } from "@/config/disclosure";
 import { buildMetadata } from "@/lib/seo";
@@ -35,7 +35,7 @@ function ValueCell({ value, isLink = false }) {
   return <span className="font-medium text-brand-charcoal">{value}</span>;
 }
 
-function DocumentCell({ docUrl }) {
+function DocumentCell({ docUrl, label = "View PDF" }) {
   if (!docUrl) {
     return (
       <span className="inline-flex items-center gap-1.5 text-xs font-medium text-brand-slate/80">
@@ -52,7 +52,7 @@ function DocumentCell({ docUrl }) {
       className="inline-flex items-center gap-1.5 bg-brand-crimson px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-white transition-colors hover:bg-brand-crimson-dark"
     >
       <FileText className="h-3.5 w-3.5" />
-      <span>View PDF</span>
+      <span>{label}</span>
     </a>
   );
 }
@@ -72,7 +72,7 @@ export default function MandatoryDisclosurePage() {
         eyebrow="CBSE Appendix IX"
         title="Mandatory Public Disclosure"
         subtitle="Official CBSE Appendix IX disclosure structure for Prakash Public School, Ishwarpur (Urun-Islampur), Maharashtra."
-        breadcrumbs={[{ label: "Mandatory Public Disclosure", href: "/mandatory-disclosure" }]}
+        breadcrumbs={[{ label: "Mandatory Disclosure", href: "/mandatory-disclosure" }]}
       />
 
       {/* Quick Section Jump Bar */}
@@ -126,6 +126,10 @@ export default function MandatoryDisclosurePage() {
             <h2 className="font-display text-2xl font-extrabold text-brand-charcoal">
               B. Documents and Information (PDFs)
             </h2>
+            <div className="mt-4 flex items-start gap-2.5 border-l-4 border-brand-amber bg-brand-amber-light p-4 text-xs font-medium text-brand-charcoal sm:text-sm">
+              <Info className="mt-0.5 h-4 w-4 shrink-0 text-brand-amber" />
+              <span>{disclosureConfig.attestationNote}</span>
+            </div>
             <div className="mt-5 overflow-x-auto border border-brand-border">
               <table className="w-full min-w-[600px] border-collapse text-left text-sm">
                 <thead className="bg-brand-charcoal text-xs uppercase tracking-wider text-white">
@@ -184,32 +188,36 @@ export default function MandatoryDisclosurePage() {
                 { title: "Result Class: X", rows: disclosureConfig.boardResults.classX },
                 { title: "Result Class: XII", rows: disclosureConfig.boardResults.classXII },
               ].map((board) => (
-                <div key={board.title} className="border border-brand-border">
+                <div key={board.title} className="overflow-x-auto border border-brand-border">
                   <div className="border-b border-brand-border bg-brand-ivory px-5 py-3 font-display text-base font-bold text-brand-charcoal">
                     {board.title}
                   </div>
-                  <table className="w-full border-collapse text-left text-xs sm:text-sm">
+                  <table className="w-full min-w-[460px] border-collapse text-left text-xs sm:text-sm">
                     <thead className="border-b border-brand-border bg-white text-brand-slate">
                       <tr>
+                        <th className="px-4 py-2.5">S. No.</th>
                         <th className="px-4 py-2.5">Year</th>
                         <th className="px-4 py-2.5">Registered</th>
                         <th className="px-4 py-2.5">Passed</th>
                         <th className="px-4 py-2.5">Pass %</th>
+                        <th className="px-4 py-2.5">Remarks</th>
                       </tr>
                     </thead>
                     <tbody>
                       {board.rows.length > 0 ? (
-                        board.rows.map((r) => (
+                        board.rows.map((r, idx) => (
                           <tr key={r.year} className="border-b border-brand-border last:border-none">
+                            <td className="px-4 py-2.5 font-bold text-brand-crimson">{idx + 1}</td>
                             <td className="px-4 py-2.5 font-semibold">{r.year}</td>
                             <td className="px-4 py-2.5">{r.registered}</td>
                             <td className="px-4 py-2.5">{r.passed}</td>
                             <td className="px-4 py-2.5 font-bold text-brand-crimson">{r.percentage}</td>
+                            <td className="px-4 py-2.5 text-brand-slate">{r.remarks || "—"}</td>
                           </tr>
                         ))
                       ) : (
                         <tr>
-                          <td colSpan={4} className="px-4 py-5 text-center text-xs text-brand-slate">
+                          <td colSpan={6} className="px-4 py-5 text-center text-xs text-brand-slate">
                             Board examination result records to be published by the school.
                           </td>
                         </tr>
@@ -227,12 +235,13 @@ export default function MandatoryDisclosurePage() {
               D. Staff (Teaching)
             </h2>
             <div className="mt-5 overflow-x-auto border border-brand-border">
-              <table className="w-full min-w-[600px] border-collapse text-left text-sm">
+              <table className="w-full min-w-[700px] border-collapse text-left text-sm">
                 <thead className="bg-brand-charcoal text-xs uppercase tracking-wider text-white">
                   <tr>
                     <th className="w-20 px-5 py-3.5">Sl. No.</th>
                     <th className="px-5 py-3.5">Information</th>
-                    <th className="px-5 py-3.5">Details</th>
+                    <th className="px-5 py-3.5">Number / Strength</th>
+                    <th className="px-5 py-3.5">Name and Qualifications</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-brand-border">
@@ -241,7 +250,17 @@ export default function MandatoryDisclosurePage() {
                       <td className="px-5 py-3.5 font-bold text-brand-crimson">{row.sl}</td>
                       <td className="px-5 py-3.5 font-semibold text-brand-charcoal">{row.label}</td>
                       <td className="px-5 py-3.5">
-                        <ValueCell value={row.value} />
+                        <ValueCell value={row.strength} />
+                      </td>
+                      <td className="px-5 py-3.5">
+                        <div className="space-y-2">
+                          <ValueCell value={row.nameAndQualifications} />
+                          {row.listLabel && (
+                            <div className="pt-1">
+                              <DocumentCell docUrl={row.listDocUrl} label={row.listLabel} />
+                            </div>
+                          )}
+                        </div>
                       </td>
                     </tr>
                   ))}

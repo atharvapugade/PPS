@@ -93,7 +93,7 @@ export default function Navbar() {
               >
                 <Link
                   href={item.href}
-                  className={`relative inline-flex h-10 items-center gap-1 whitespace-nowrap px-2.5 text-[12.5px] font-semibold tracking-wide transition-colors 2xl:px-3.5 2xl:text-[13px] ${
+                  className={`relative inline-flex h-10 items-center gap-1 whitespace-nowrap px-2 text-[12px] font-semibold tracking-wide transition-colors 2xl:px-3 2xl:text-[13px] ${
                     solidNav
                       ? active
                         ? "text-brand-crimson"
@@ -113,7 +113,7 @@ export default function Navbar() {
                   )}
                   {active && (
                     <span
-                      className={`absolute bottom-0 left-2.5 right-2.5 h-[2px] 2xl:left-3.5 2xl:right-3.5 ${
+                      className={`absolute bottom-0 left-2 right-2 h-[2px] 2xl:left-3 2xl:right-3 ${
                         solidNav ? "bg-brand-crimson" : "bg-brand-amber-bright"
                       }`}
                     />

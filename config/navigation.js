@@ -73,6 +73,7 @@ export const navigationConfig = {
     { label: "Beyond Academics", href: "/beyond-academics" },
     { label: "Achievements", href: "/achievements" },
     { label: "Gallery", href: "/gallery" },
+    { label: "Mandatory Disclosure", href: "/mandatory-disclosure" },
     { label: "Contact", href: "/contact" },
   ],
   cta: {
